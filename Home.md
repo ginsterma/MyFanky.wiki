@@ -3,41 +3,42 @@
 * Pseudocode von Faddy:  ----------------------------------------------------
 
 
-Programm startet
-GUI erscheint.
-Folgende auswahl möglichkeiten:
-Login (PW, ID, PW vergessen,USW
-Nachm login:
-Lernen Starten
-Karten/Stapel
-Einstellungen
-Ausloggen
+Programm startet<br>
+GUI erscheint<br>
+Folgende Auswahlmöglichkeiten:<br>
+Login (PW, ID, PW vergessen,USW<br>
+Nachm login:<br>
+Lernen Starten<br>
+Karten/Stapel<br>
+Einstellungen<br>
+Ausloggen<br>
 
+<br><br>
 
+Spiel starten:<br>
+{<br>
+Neuen Stapel starten()<br>
+<br>
 
-Spiel starten:
-{
-Neuen Stapel starten()
+Fortsetzen()<br>
 
+{<br>
+Start ab letzten Stand ()<br>
+Karte erscheint mit Frage ()<br>
+Unten Button: <br>
 
-Fortsetzen()
+antwort anzeigen<br>
+ (<br>
+Antwort wird angezeigt, wenn man draufklickt<br>
+ )<br>
 
-{
-Start ab letzten Stand ()
-Karte erscheint mit Frage ()
-Unten Button: 
-
-antwort anzeigen
- (
-Antwort wird angezeigt, wenn man draufklickt
- )
-
-Unten 4 kategorien: (Sehr gut, gut, mittel, schlecht)
-User schätzt sich selbst ein und klickt.
-Karte klappt zu, wird je nach Wissensstand zur wiedervorlage weggelegt (Später: evtl. mit vorschlägen, beispeilen und  weiteren erklärungen und vorschlägen und verweisen auf wiki oder dg.) 
-die nächste Karte erscheint
-Vorgang wiederholt sich bis vom user beendet wird
-}
+Unten 4 kategorien: (Sehr gut, gut, mittel, schlecht)<br>
+User schätzt sich selbst ein und klickt.<br>
+Karte klappt zu, wird je nach Wissensstand zur wiedervorlage weggelegt <br>
+(Später: evtl. mit vorschlägen, beispeilen und  weiteren erklärungen und vorschlägen und verweisen auf wiki oder dg.) <br>
+die nächste Karte erscheint<br>
+Vorgang wiederholt sich bis vom user beendet wird<br>
+}<br>
 
 *  Ende Pseudocode ------------------------------------------------------------
 
