@@ -1,4 +1,4 @@
-Welcome to the MyFanky wiki!
+# MyFanky WIKI
 
 * Pseudocode von Faddy:  ----------------------------------------------------
 
@@ -39,5 +39,5 @@ die nächste Karte erscheint
 Vorgang wiederholt sich bis vom user beendet wird
 }
 
-Ende Pseudocode ------------------------------------------------------------
+*  Ende Pseudocode ------------------------------------------------------------
 
